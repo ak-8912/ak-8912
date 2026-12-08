@@ -1,0 +1,109 @@
+<svg viewBox="0 0 680 650" xmlns="http://www.w3.org/2000/svg" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', monospace">
+<style>
+:root { --bg:#ffffff; --bg1:#f6f8fa; --border:#d0d7de; --text:#1f2328; --muted:#656d76; --tag-bg:#f6f8fa; --tag-border:#d0d7de; }
+@media (prefers-color-scheme: dark) {
+:root { --bg:#0d1117; --bg1:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e; --tag-bg:#161b22; --tag-border:#30363d; }
+}
+</style>
+<rect width="680" height="650" fill="var(--bg)"/>
+
+<!-- name + tagline -->
+<text x="32" y="44" font-size="13" font-weight="500" fill="var(--text)" letter-spacing="1.5">akhil chovatiya</text>
+<text x="32" y="62" font-size="11" fill="var(--muted)" letter-spacing="0.3">frontend developer · react · next.js · building useful products</text>
+<line x1="32" y1="78" x2="648" y2="78" stroke="var(--border)" stroke-width="0.5"/>
+
+<text x="32" y="98" font-size="9" fill="var(--muted)" letter-spacing="2" font-weight="500">SELECTED WORK</text>
+
+<!-- project grid -->
+<rect x="32" y="110" width="616" height="260" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<line x1="340" y1="110" x2="340" y2="370" stroke="var(--border)" stroke-width="0.5"/>
+<line x1="32" y1="240" x2="648" y2="240" stroke="var(--border)" stroke-width="0.5"/>
+
+<!-- Kombineo -->
+<text x="48" y="136" font-size="11.5" font-weight="500" fill="var(--text)" letter-spacing="0.3">Kombineo</text>
+<text x="48" y="154" font-size="10" fill="var(--muted)">Contributed to a Europe-based CRM, building</text>
+<text x="48" y="168" font-size="10" fill="var(--muted)">data-heavy screens and improving complex</text>
+<text x="48" y="182" font-size="10" fill="var(--muted)">workflows and the overall user experience.</text>
+<rect x="48" y="196" width="58" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="77" y="208" font-size="9" fill="var(--muted)" text-anchor="middle">next.js</text>
+<rect x="112" y="196" width="66" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="145" y="208" font-size="9" fill="var(--muted)" text-anchor="middle">typescript</text>
+<rect x="184" y="196" width="44" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="206" y="208" font-size="9" fill="var(--muted)" text-anchor="middle">mui</text>
+
+<!-- TruSyft -->
+<text x="356" y="136" font-size="11.5" font-weight="500" fill="var(--text)" letter-spacing="0.3">TruSyft</text>
+<text x="356" y="154" font-size="10" fill="var(--muted)">Built a responsive product from scratch with</text>
+<text x="356" y="168" font-size="10" fill="var(--muted)">authentication, database integration and</text>
+<text x="356" y="182" font-size="10" fill="var(--muted)">reusable, polished application interfaces.</text>
+<rect x="356" y="196" width="58" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="385" y="208" font-size="9" fill="var(--muted)" text-anchor="middle">next.js</text>
+<rect x="420" y="196" width="66" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="453" y="208" font-size="9" fill="var(--muted)" text-anchor="middle">typescript</text>
+<rect x="492" y="196" width="62" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="523" y="208" font-size="9" fill="var(--muted)" text-anchor="middle">supabase</text>
+
+<!-- GiftCity -->
+<text x="48" y="266" font-size="11.5" font-weight="500" fill="var(--text)" letter-spacing="0.3">GiftCity Utilities Portal</text>
+<text x="48" y="284" font-size="10" fill="var(--muted)">Worked in a three-developer frontend team on</text>
+<text x="48" y="298" font-size="10" fill="var(--muted)">Power, Water and Solid Waste utility workflows</text>
+<text x="48" y="312" font-size="10" fill="var(--muted)">with form-heavy, data-driven interfaces.</text>
+<rect x="48" y="326" width="42" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="69" y="338" font-size="9" fill="var(--muted)" text-anchor="middle">react</text>
+<rect x="96" y="326" width="44" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="118" y="338" font-size="9" fill="var(--muted)" text-anchor="middle">mui</text>
+<rect x="146" y="326" width="58" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="175" y="338" font-size="9" fill="var(--muted)" text-anchor="middle">formik</text>
+
+<!-- Healthray -->
+<text x="356" y="266" font-size="11.5" font-weight="500" fill="var(--text)" letter-spacing="0.3">Healthray Lab</text>
+<text x="356" y="284" font-size="10" fill="var(--muted)">Developed lab-management UI features with</text>
+<text x="356" y="298" font-size="10" fill="var(--muted)">forms, API-driven data, rich-text editing and</text>
+<text x="356" y="312" font-size="10" fill="var(--muted)">PDF report generation and permissions.</text>
+<rect x="356" y="326" width="42" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="377" y="338" font-size="9" fill="var(--muted)" text-anchor="middle">react</text>
+<rect x="404" y="326" width="68" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="438" y="338" font-size="9" fill="var(--muted)" text-anchor="middle">reactstrap</text>
+<rect x="478" y="326" width="56" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/>
+<text x="506" y="338" font-size="9" fill="var(--muted)" text-anchor="middle">rtk query</text>
+
+<line x1="32" y1="390" x2="648" y2="390" stroke="var(--border)" stroke-width="0.5"/>
+<text x="32" y="410" font-size="9" fill="var(--muted)" letter-spacing="2" font-weight="500">EXPERIENCE</text>
+
+<text x="32" y="432" font-size="11" font-weight="500" fill="var(--text)">Benefits Reimagined — Freelance Frontend Developer</text>
+<text x="636" y="432" font-size="10" fill="var(--muted)" text-anchor="end">Present</text>
+<text x="32" y="447" font-size="10" fill="var(--muted)">Freelance frontend development</text>
+
+<text x="32" y="474" font-size="11" font-weight="500" fill="var(--text)">Bigscal Technologies — React.js Developer</text>
+<text x="636" y="474" font-size="10" fill="var(--muted)" text-anchor="end">Aug 2023 – Apr 2026</text>
+<text x="32" y="489" font-size="10" fill="var(--muted)">Production React applications, reusable components and responsive interfaces</text>
+
+<text x="32" y="516" font-size="11" font-weight="500" fill="var(--text)">Bigscal Technologies — React.js Trainee</text>
+<text x="636" y="516" font-size="10" fill="var(--muted)" text-anchor="end">Feb 2023 – Jul 2023</text>
+<text x="32" y="531" font-size="10" fill="var(--muted)">Frontend development foundations and hands-on React.js experience</text>
+
+<line x1="32" y1="550" x2="648" y2="550" stroke="var(--border)" stroke-width="0.5"/>
+<text x="32" y="570" font-size="9" fill="var(--muted)" letter-spacing="2" font-weight="500">STACK</text>
+
+<!-- compact skill tags -->
+<g font-size="9" fill="var(--muted)" text-anchor="middle">
+<rect x="32" y="582" width="48" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="56" y="594">react</text>
+<rect x="86" y="582" width="54" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="113" y="594">next.js</text>
+<rect x="146" y="582" width="70" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="181" y="594">typescript</text>
+<rect x="222" y="582" width="58" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="251" y="594">javascript</text>
+<rect x="286" y="582" width="62" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="317" y="594">supabase</text>
+<rect x="354" y="582" width="54" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="381" y="594">node.js</text>
+<rect x="414" y="582" width="62" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="445" y="594">tailwind</text>
+<rect x="482" y="582" width="48" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="506" y="594">redux</text>
+<rect x="536" y="582" width="60" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="566" y="594">tanstack</text>
+
+<rect x="32" y="604" width="52" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="58" y="616">zustand</text>
+<rect x="90" y="604" width="54" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="117" y="616">shadcn</text>
+<rect x="150" y="604" width="42" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="171" y="616">zod</text>
+<rect x="198" y="604" width="50" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="223" y="616">mui</text>
+<rect x="254" y="604" width="56" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="282" y="616">cypress</text>
+<rect x="316" y="604" width="46" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="339" y="616">sql</text>
+<rect x="368" y="604" width="56" height="16" rx="2" fill="var(--tag-bg)" stroke="var(--tag-border)" stroke-width="0.5"/><text x="396" y="616">git</text>
+</g>
+<line x1="32" y1="638" x2="648" y2="638" stroke="var(--border)" stroke-width="0.5"/>
+</svg>
